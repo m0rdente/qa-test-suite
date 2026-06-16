@@ -1,0 +1,6 @@
+[
+  {"titulo": "Implementar login", "descricao": "Autenticacao JWT", "status": "em_andamento"},
+  {"titulo": "Escrever testes",   "descricao": "Cobertura minima 80%", "status": "pendente"},
+  {"titulo": "Deploy producao",   "descricao": "Subir para o servidor", "status": "pendente"},
+  {"titulo": "Code review PR#12", "descricao": null, "status": "concluida"}
+]
